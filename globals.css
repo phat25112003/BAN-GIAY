@@ -1,0 +1,53 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0px;
+  height: 100%;
+}
+
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+a {
+  text-decoration: none;
+}
+
+
+@font-face {
+  font-family: "Itim-Regular";
+  src: local("Itim-Regular");
+}
+
+
+@font-face {
+  font-family: "Holtwood One SC-Regular";
+  src: local("Holtwood One SC-Regular");
+}
+
+
+@font-face {
+  font-family: "Impact-Regular";
+  src: local("Impact-Regular");
+}
+
+@font-face {
+  font-family: "Instrument Sans-Regular";
+  src: local("Instrument Sans-Regular");
+}
+
+
+@font-face {
+  font-family: "Fruktur-Regular";
+  src: local("Fruktur-Regular");
+}
+
+
+@font-face {
+  font-family: "Hammersmith One-Regular";
+  src: local("Hammersmith One-Regular");
+}

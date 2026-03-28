@@ -1,0 +1,173 @@
+
+body { font-family: 'Instrument Sans-Regular', sans-serif; margin: 0; }
+.home { width: 100%; max-width: 1440px; margin: 0 auto; }
+
+
+.header { background-color: #FACF24; padding: 10px 60px; height: 120px; }
+.header-container { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    height: 100%; 
+}
+.home .icon-phone {
+    width: 30px;      
+    height: auto;     
+    object-fit: contain;
+    margin-right: 10px; 
+    position: relative; 
+    vertical-align: middle;
+}
+
+.header-icons {
+    display: flex;
+    gap: 20px;         
+    align-items: center;
+}
+
+.header-icons img {
+    width: 28px;       
+    height: 28px;
+    cursor: pointer;    
+    transition: transform 0.2s; 
+}
+
+.header-icons img:hover {
+    transform: scale(1.1); 
+}
+.hotline { display: flex; align-items: center; gap: 10px; }
+.hotline-label { font-weight: bold; font-size: 24px; display: block; }
+.hotline-number { font-size: 20px; }
+.logo { height: 100px; }
+.header-icons { display: flex; gap: 20px; }
+.header-icons img { width: 35px; cursor: pointer; }
+/* Nav - Màu đỏ */
+.main-nav { background-color: #FF0000; }
+.main-nav ul { 
+    display: flex; 
+    justify-content: center; 
+    list-style: none; 
+    padding: 15px 0; 
+    margin: 0; 
+}
+.main-nav a { 
+    color: white; 
+    text-decoration: none; 
+    font-size: 22px; 
+    padding: 0 40px; 
+}
+
+
+.banner { background-color: #2D9CDB; height: 400px; position: relative; display: flex; align-items: center; }
+.banner-content { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+.banner-image-container img { max-height: 350px; }
+
+
+.section-title { text-align: center; color: #FF0000; margin: 40px 0; font-size: 32px; }
+.products-grid { 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; 
+    padding: 0 100px; 
+    margin-bottom: 100px;
+}
+.product-card h3 { font-size: 18px; margin: 15px 0 5px; }
+.product-card .price { color: #FF0000; font-weight: bold; }
+.product-img-wrapper { background-color: #F2F2F2; position: relative; height: 200px; display: flex; align-items: center; justify-content: center; }
+.product-img-wrapper img { max-width: 90%; }
+.product-card img, 
+.product-img-wrapper img {
+    max-height: 100%;   
+    width: auto;       
+    height: auto;      
+    object-fit: contain; 
+    display: block;      
+    margin: 0 auto;      
+}
+
+.badge-out { 
+    position: absolute; top: 10px; right: 10px; 
+    background: red; color: white; padding: 5px 15px; 
+    font-family: 'Fruktur', cursive; 
+}
+
+
+.colors { display: flex; gap: 8px; margin-top: 10px; }
+.dot { width: 15px; height: 15px; border-radius: 50%; display: inline-block; cursor: pointer; }
+.black { background: black; } .blue { background: blue; } .red { background: red; } 
+.purple { background: purple; } .lime { background: limegreen; }
+
+
+
+.footer-container {
+  background-color: #000000;
+  display: flex;           
+  justify-content: space-around; 
+  align-items: flex-start;
+  padding: 60px 100px;     
+  color: white;
+  width: 100%;
+  min-height: 250px;
+}
+
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.input-group {
+  display: flex;
+  margin-top: 20px;
+}
+
+.input-group input {
+  width: 350px;
+  height: 50px;
+  padding: 0 15px;
+  background-color: #d9d9d9;
+  border: none;
+  font-family: "Itim-Regular", sans-serif;
+}
+
+.input-group button {
+  background-color: #ff0000; 
+  color: white;
+  border: none;
+  padding: 0 30px;
+  cursor: pointer;
+  font-family: "Hammersmith One-Regular", sans-serif;
+  font-size: 20px;
+}
+
+
+.footer-section h4 {
+  font-family: "Itim-Regular", sans-serif;
+  font-size: 24px;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 12px;
+}
+
+.footer-section a, 
+.footer-section p {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Instrument Sans-Regular", sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.footer-section a:hover {
+  text-decoration: underline;
+}
